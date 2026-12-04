@@ -20,13 +20,13 @@ That YouTube lecture from a group chat, the article a friend sent last month, th
 
 Real screens from the app, with a made-up library.
 
-| Library | A category | Unsorted | Import |
+| Library | All links | A category | Unsorted |
 |---|---|---|---|
-| <img src="images/library-en.png" width="200" alt="Library"> | <img src="images/category-en.png" width="200" alt="A category"> | <img src="images/unsorted-en.png" width="200" alt="Unsorted with suggestions"> | <img src="images/import-en.png" width="200" alt="Import"> |
+| <img src="images/library-en.png" width="200" alt="Library"> | <img src="images/all-en.png" width="200" alt="All links by the date they were sent"> | <img src="images/category-en.png" width="200" alt="A category"> | <img src="images/unsorted-en.png" width="200" alt="Unsorted with suggestions"> |
 
-| A link | Revisit | Sorting modes | بالعربي |
+| Import | A link | Revisit | بالعربي |
 |---|---|---|---|
-| <img src="images/link-en.png" width="200" alt="A link and where it came from"> | <img src="images/revisit-en.png" width="200" alt="Revisit: links coming back"> | <img src="images/modes-en.png" width="200" alt="Choosing how it sorts"> | <img src="images/library-ar.png" width="200" alt="Library in Arabic"> |
+| <img src="images/import-en.png" width="200" alt="Import"> | <img src="images/link-en.png" width="200" alt="A link and where it came from"> | <img src="images/revisit-en.png" width="200" alt="Revisit: links coming back"> | <img src="images/all-ar.png" width="200" alt="All links in Arabic"> |
 
 ## The core idea: it never sees a password
 
@@ -41,7 +41,7 @@ Everything is stored and processed on the device. There is no LinkVault server.
 ## What it does
 
 - **Imports**
-  - **WhatsApp chats:** Android, iPhone and Arabic-format exports, `.txt` or `.zip`.
+  - **WhatsApp chats:** Android, iPhone and Arabic-format exports, `.txt` or `.zip`. Links typed without `https://` (like `coursera.org/learn/…`) are found too.
   - **Facebook and Messenger:** saved items and links from chats, from Meta's "Export your information" (JSON).
   - **Instagram:** saved posts and links from DMs, from the same Meta download.
   - **YouTube:** Watch later, Liked videos and your own playlists from Google Takeout. The playlist name becomes the source.
@@ -51,6 +51,8 @@ Everything is stored and processed on the device. There is no LinkVault server.
   - **LinkVault backups:** export your library, then import it on a new phone.
 - **No duplicates.** Import the same chat again and only the new links come in. The same link from two people is one link with two senders.
 - **Previews.** Titles and pictures are read in the background, with a Wi-Fi-only option and polite pacing per site.
+- **All links, by when they were sent.** One list of everything, by the date of the chat message rather than the import, month by month, newest or oldest first, with Jump to date.
+- **Sort by date anywhere.** Unsorted and every category have a Newest first / Oldest first button, and each link shows the date it was sent.
 - **Revisit later.** Pick a time (in a few hours, tomorrow, next week) and your phone reminds you with a notification. A Revisit tab shows what's due and what's coming up.
 - **Filter by source.** One tap shows only what came from WhatsApp, Bookmarks, YouTube, LinkedIn and so on, on every screen.
 - **Organisation.** Categories you can rename, recolour and add to, tags, notes, and a status for each link: New, Done or Archived. Tap a link and it opens in its own app.
@@ -87,7 +89,7 @@ No account, no login, no analytics, no ads. The app goes online only to read lin
 - **SQLite** on the device, plus a JSON export that can be imported back.
 - The AI model runs through **ONNX Runtime** in native Android code on a background thread. Tokenizing, the keyword scorer and the classifier are pure Dart, so they're unit-tested and run in background isolates.
 - A foreground notification keeps long imports and preview reads alive when you leave the app.
-- 132 automated tests cover every import format, URL cleaning, the tokenizer, the sorters, restore, and every main screen in both languages on phone, Fold and tablet sizes and with large text.
+- 145 automated tests cover every import format, URL cleaning, the tokenizer, the sorters, restore, and every main screen in both languages on phone, Fold and tablet sizes and with large text.
 
 ## Coming next
 

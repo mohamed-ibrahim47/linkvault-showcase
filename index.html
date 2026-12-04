@@ -174,7 +174,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
 <main class="wrap" id="top">
   <div class="hero">
     <div class="reveal">
-      <span class="badge"><b></b>Android · English &amp; العربية · Version 1.4.1</span>
+      <span class="badge"><b></b>Android · English &amp; العربية · Version 1.5.1</span>
       <h1>All the links people send you, <em>sorted by topic</em>.</h1>
       <p class="lead">That lecture from a group chat, the article a friend sent last month, the course you bookmarked: LinkVault collects them in one place and sorts them by what they're about. On your phone, with no account and no server.</p>
       <div class="cta">
@@ -193,7 +193,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
   <div class="stats reveal">
     <div class="stat"><b>0</b><span>accounts, passwords or servers</span></div>
     <div class="stat"><b>3</b><span>ways to sort, from keywords to on-device AI</span></div>
-    <div class="stat"><b>132</b><span>automated tests, from parsing to phone and tablet sizes</span></div>
+    <div class="stat"><b>145</b><span>automated tests, from parsing to phone and tablet sizes</span></div>
     <div class="stat"><b>2</b><span>languages, English and Arabic</span></div>
   </div>
 
@@ -207,13 +207,28 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
           <li><span><b>Share from any app.</b> Tap Share, pick LinkVault, and it's saved and sorted before you're back in the chat.</span></li>
           <li><span><b>Paste a link, or a whole list</b> with the + button. A OneTab export or a note full of links comes in at once, titles kept.</span></li>
           <li><span><b>New, Done, Archived:</b> keep track of what you've watched or read.</span></li>
+          <li><span><b>Newest or oldest first</b> in every category, with the date each link was sent.</span></li>
           <li><span><b>Search</b> titles, notes, tags, or who sent it and in which chat.</span></li>
         </ul>
       </div>
       <div class="shots"><div class="phone"><img src="images/category-en.png" alt="A category with its links" loading="lazy"></div><div class="phone"><img src="images/link-en.png" alt="A link with where it came from" loading="lazy"></div></div>
     </div>
 
-    <div class="feature flip reveal" style="--c: rgba(255,111,125,.22)">
+    <div class="feature flip reveal" style="--c: rgba(168,139,255,.22)">
+      <div>
+        <div class="kicker">All links</div>
+        <h2>Every link, by when it was sent</h2>
+        <p class="sub">One list of everything, in the order it reached you: the date of the chat message, not the day you imported it.</p>
+        <ul class="ticks">
+          <li><span><b>Month by month,</b> newest or oldest first.</span></li>
+          <li><span><b>Jump to a date</b> and the list opens right there.</span></li>
+          <li><span><b>Filter by source</b> to walk back through one chat's links, or only your bookmarks.</span></li>
+        </ul>
+      </div>
+      <div class="shots"><div class="phone"><img src="images/all-en.png" alt="All links by the date they were sent, with month headers" loading="lazy"></div></div>
+    </div>
+
+    <div class="feature reveal" style="--c: rgba(255,111,125,.22)">
       <div>
         <div class="kicker">Unsorted</div>
         <h2>Not sure? It asks, then learns</h2>
@@ -221,19 +236,20 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
         <ul class="ticks">
           <li><span><b>Suggestions from your own library:</b> words the link shares with links you already sorted, and who usually sends what.</span></li>
           <li><span><b>Every tap teaches it.</b> Move a link once and similar links follow.</span></li>
+          <li><span><b>Newest or oldest first,</b> so the links from a chat you just imported are easy to find.</span></li>
           <li><span><b>Hold to select several</b> and delete them at once, with Undo.</span></li>
         </ul>
       </div>
       <div class="shots"><div class="phone"><img src="images/unsorted-en.png" alt="Unsorted links with suggestions" loading="lazy"></div></div>
     </div>
 
-    <div class="feature reveal" style="--c: rgba(51,214,196,.22)">
+    <div class="feature flip reveal" style="--c: rgba(51,214,196,.22)">
       <div>
         <div class="kicker">Import</div>
         <h2>Bring in years of old links</h2>
         <p class="sub">From files you export yourself. LinkVault reads them on the phone and never logs in anywhere.</p>
         <ul class="ticks">
-          <li><span><b>WhatsApp chats:</b> Export chat → Without media, then share it to LinkVault. Android, iPhone and Arabic-format exports all work.</span></li>
+          <li><span><b>WhatsApp chats:</b> Export chat → Without media, then share it to LinkVault. Android, iPhone and Arabic-format exports all work, and links typed without https:// are found too.</span></li>
           <li><span><b>Facebook, Messenger and Instagram:</b> saved posts and links from chats, from Meta's own "Export your information" download.</span></li>
           <li><span><b>YouTube</b> Watch later, Liked videos and your playlists from Google Takeout, and <b>LinkedIn</b> links from messages, saved jobs and your posts.</span></li>
           <li><span><b>Browser bookmarks</b> from Chrome, Edge, Firefox or Safari. Folder names become sorting hints.</span></li>
@@ -245,7 +261,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
       <div class="shots"><div class="phone"><img src="images/import-en.png" alt="Import: WhatsApp, Facebook, Instagram, YouTube, LinkedIn, bookmarks and lists" loading="lazy"></div></div>
     </div>
 
-    <div class="feature flip reveal" style="--c: rgba(91,180,255,.2)">
+    <div class="feature reveal" style="--c: rgba(91,180,255,.2)">
       <div>
         <div class="kicker">Revisit</div>
         <h2>Not now? It reminds you</h2>
@@ -259,7 +275,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
       <div class="shots"><div class="phone"><img src="images/revisit-en.png" alt="Revisit: links coming back" loading="lazy"></div></div>
     </div>
 
-    <div class="feature reveal" style="--c: rgba(255,181,71,.2)">
+    <div class="feature flip reveal" style="--c: rgba(255,181,71,.2)">
       <div>
         <div class="kicker">Sorting modes</div>
         <h2>You choose how smart it gets</h2>
@@ -280,7 +296,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
     <p class="sub">A link in the wrong place is worse than a link in Unsorted, so every step only sorts when it's sure, and passes the rest on.</p>
     <div class="flow">
       <div class="card"><div class="ic" style="background: rgba(91,180,255,.14)">🔗</div><h3>Read the link</h3><p>Title and description from the page, or from YouTube for videos. Previews are fetched politely, Wi-Fi only if you like.</p></div>
-      <div class="card"><div class="ic" style="background: rgba(51,214,196,.14)">#</div><h3>Keywords</h3><p>Dozens of words per category in English and Arabic, with Arabic spelling variants folded together.</p></div>
+      <div class="card"><div class="ic" style="background: rgba(51,214,196,.14)">#</div><h3>Keywords</h3><p>Dozens of words per category in English and Arabic, with Arabic spelling variants folded together. A job offer goes to Jobs even when it lists a dozen technologies.</p></div>
       <div class="card"><div class="ic" style="background: rgba(168,139,255,.14)">✦</div><h3>Meaning (Smart)</h3><p>A multilingual model turns each link into a "meaning" vector, and a small classifier trained on your own sorted links decides.</p></div>
       <div class="card"><div class="ic" style="background: rgba(255,111,125,.14)">?</div><h3>Ask you</h3><p>Still unsure? It goes to Unsorted with three suggestions, and your answer becomes a new example.</p></div>
     </div>
@@ -310,6 +326,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
     <div class="gallery">
       <figure><div class="phone"><img src="images/intro-en.png" alt="Welcome tour" loading="lazy"></div><figcaption>Welcome</figcaption></figure>
       <figure><div class="phone"><img src="images/library-en.png" alt="Library" loading="lazy"></div><figcaption>Library</figcaption></figure>
+      <figure><div class="phone"><img src="images/all-en.png" alt="All links" loading="lazy"></div><figcaption>All links</figcaption></figure>
       <figure><div class="phone"><img src="images/category-en.png" alt="A category" loading="lazy"></div><figcaption>A category</figcaption></figure>
       <figure><div class="phone"><img src="images/link-en.png" alt="A link" loading="lazy"></div><figcaption>A link</figcaption></figure>
       <figure><div class="phone"><img src="images/unsorted-en.png" alt="Unsorted" loading="lazy"></div><figcaption>Unsorted</figcaption></figure>
@@ -320,6 +337,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
       <figure><div class="phone"><img src="images/library-ar.png" alt="Library in Arabic" loading="lazy"></div><figcaption>المكتبة</figcaption></figure>
       <figure><div class="phone"><img src="images/unsorted-ar.png" alt="Unsorted in Arabic" loading="lazy"></div><figcaption>غير مصنّف</figcaption></figure>
       <figure><div class="phone"><img src="images/category-ar.png" alt="A category in Arabic" loading="lazy"></div><figcaption>تصنيف</figcaption></figure>
+      <figure><div class="phone"><img src="images/all-ar.png" alt="All links in Arabic" loading="lazy"></div><figcaption>كل الروابط</figcaption></figure>
     </div>
   </section>
 
